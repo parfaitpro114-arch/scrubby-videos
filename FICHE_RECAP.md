@@ -42,9 +42,13 @@
   - une fausse précision : « de manière impaire », « fait maison » sur un produit acheté, « Nutri-Score A » sur une pâte à tartiner ;
   - une alternative idiote : « mains propres ou sales, ça dépend pour qui tu cuisines » ;
   - une contradiction : « sans beurre » puis « tu mets 10 kilos de beurre ».
-- Une blague ne doit jamais rallonger l'étape de plus d'une petite phrase. Pas de blagues longues ni de mises en scène.
+- **Blagues ULTRA courtes : 2 à 5 mots, glissées dans la phrase. Vite dit, vite fini.** Jamais une phrase entière en plus pour une blague.
+  - Bon : « du sel salé », « un œuf de dinosaure », « du beurre mou, pas trop mou ».
+  - Trop long (vidéo 3, à ne plus faire) : « sinon tu remontes le temps », « Moi j'ai des gants, mais je les prête pas », « La troisième, tu la manges, c'est le salaire du chef », « pour que tes invités croient que c'est healthy ».
+  - Dans le doute : couper la blague et garder la recette.
 - **Fin** : « Et voilà, nous y est. » (faute volontaire) puis « Je te laisse écouter ce bruit [croustillant…] quand je prends une bouchée », suivi d'un bruit absurde sans rapport (chasse d'eau, verre cassé…). Plus les appels à l'action.
-- Durée : 1 minute ou un peu plus. Les quantités, temps et températures restent exacts (sauf quand c'est clairement une blague).
+- **Durée cible : entre 1 min 00 et 1 min 06.** Toute la recette doit rester (chaque étape visible). Pour tenir le temps : couper des moments inutiles des images, accélérer certains plans, et raccourcir les blagues (jamais la recette).
+- Les quantités, temps et températures restent exacts (sauf quand c'est clairement une blague).
 - Toujours écrire des blagues **originales** : ne pas recopier celles des vidéos de référence.
 
 ## Le montage (script : `outils/montage_v2.py`)
