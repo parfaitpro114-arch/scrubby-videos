@@ -6,12 +6,19 @@
 - **Scrubby** : éponge de cuisine orange, cheveux en grattoir vert, toque blanche, gants blancs, tablier blanc avec une poche, baskets rouges, une dent en or. Personnage original.
 - Image de référence (fond blanc) : `images/scrubby_reference.webp`. Version détourée : `images/scrubby_reference_detoure.png`.
 - Poses disponibles : coucou (référence) et clin d'œil (`images/scrubby_clin_oeil_detoure.png`).
-- Nouvelles poses : générées par l'utilisateur dans Gemini, **fond blanc**, avec l'image de référence. Jamais de fond vert, car Scrubby a les cheveux verts.
+- Nouvelles poses : Fish Audio, modèle `nano-banana-2-1` (édition avec l'image de référence), 450 crédits la pose.
+  - Bien préciser « same 3D render, realistic porous sponge texture, NOT a flat 2D drawing », sinon certaines sortent en dessin 2D.
+  - **Fond BLEU uni (#0000FF)**, puis `outils/detour_bleu.py` : détourage parfait. Le fond blanc abîme la toque et les gants blancs (images 3D sans contour noir). Jamais de fond vert (cheveux verts).
+  - Toujours vérifier le résultat : une fois, l'IA a dessiné un autre personnage.
+- **Bibliothèque de poses 3D détourées : `images/poses/`** (choque, chuchote, colere, coucou, evier, fatigue, fouette, mange, mefiant, muscles, pleure, pointe, pouce, rit, verse). Les anciennes `scrubby_reference` et `clin_oeil` sont d'un style différent : ne plus les mélanger aux nouvelles.
 - Poses utiles à demander : choqué, bras croisés et méfiant, en train de pétrir l'air énervé, en train de rouler un croissant, allongé dans un évier, en train de croquer un plat.
 
 ## La voix
 - Fish Audio, voix « Bob l'éponge » française n°1 : id `5115ccff573e487d92d5aba8866c9606`. Alternative : la n°3, `40e8d6baa4744ca7849cd7b1db674a83`.
-- Modèle gratuit : en-tête `model: s2.1-pro-free`. Les indications d'émotion entre crochets sont jouées, pas lues : `[excited]`, `[laughs]`, `[sighs]`, `[whispers]`, `[shocked]`, `[angry]`, `[suspicious]`, `[proud]`.
+- Avec l'abonnement Plus : passer par le **connecteur Fish Audio** (`text_to_speech`, modèle `s2.1-pro`), qui utilise les crédits de l'abonnement (environ 1 crédit par caractère). L'API directe (curl) a un porte-monnaie séparé, vide : elle n'accepte que `model: s2.1-pro-free`.
+  - Le modèle `drama-3` joue trop lentement (98 s au lieu de 73 s) : à éviter pour ces vidéos.
+  - Si un mot est raté (ex. « voilààà » bafouillé), régénérer **seulement la phrase** et la recoller.
+- Modèle gratuit (API) : en-tête `model: s2.1-pro-free`. Les indications d'émotion entre crochets sont jouées, pas lues : `[excited]`, `[laughs]`, `[sighs]`, `[whispers]`, `[shocked]`, `[angry]`, `[suspicious]`, `[proud]`.
 - **Pour une voix naturelle, pas « IA »** :
   - Écrire le script **comme on parle** : « nan mais attends », « bon », « hein », « bah », « allez ».
   - Étirer certaines voyelles : « grossiiir », « voilààà ». Mettre des « … » pour les pauses.
@@ -33,7 +40,7 @@
 ## Le montage (script : `outils/montage_v2.py`)
 - Format 1080 × 1920, 30 images/s, durée cible de 1 min à 1 min 08.
 - Les images de cuisine sont coupées sur chaque phrase (ralenties ou accélérées pour coller à la voix). **Couper** les textes incrustés et le visage du créateur d'origine.
-- **Miroir** (consigne de l'utilisateur, avec l'accord du créateur) : retourner horizontalement certains plans et en laisser d'autres à l'endroit, en alternance, sans casser la lecture. Ne jamais retourner un plan où un texte serait lu à l'envers, ni deux plans qui s'enchaînent sur le même geste (sinon le mouvement « saute »). Avec ffmpeg : ajouter `hflip` aux plans choisis.
+- **Miroir** (consigne de l'utilisateur, avec l'accord du créateur) : retourner horizontalement certains plans et en laisser d'autres à l'endroit, en alternance, sans casser la lecture. Ne jamais retourner un plan où un texte serait lu à l'envers, ni deux plans qui s'enchaînent sur le même geste (sinon le mouvement « saute »). Avec ffmpeg : ajouter `hflip` aux plans choisis. Si un emballage ou un texte est dans le décor (ex. boîtes en haut de l'image), zoomer à 1,55 calé en bas sur les plans retournés pour le sortir du cadre (voir `projet2/fond.py`).
 - Scrubby en bas de l'écran, environ 1/3 de la hauteur, pieds légèrement sous le bord. Il **change de côté à chaque phrase** et entre en glissant (0,2 s) avec un petit rebond. Il « respire » légèrement.
 - Petits dessins sur les blagues : !!, ?, #!, Zzz, fumée, cœurs.
 - Sous-titres mot par mot, au centre, en majuscules blanches avec un contour noir. Les mots-chocs en jaune.
@@ -54,6 +61,7 @@
 - Pas de personnages existants (Bart, Titi, Bob l'éponge…) : c'est un risque de suppression ou de démonétisation.
 
 ## Fichiers de référence
+- **Vidéo 2 (fondant Kinder Bueno)** : `projet2/` (`fond.py` = plans + miroir, `montage.py` = Scrubby, sous-titres, effets ; vidéo `projet2/video_fondant_kinder.mp4`).
 - Vidéo test v2 : `croissants/video_croissants_v2.mp4`.
 - Effets sonores découpés : `sfx/decoupes/`.
 - Whoosh de synthèse : `sfx/`.

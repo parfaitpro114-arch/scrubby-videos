@@ -14,16 +14,18 @@ Réponds toujours en **français**, simplement : l'utilisateur est débutant.
 ## Où on en est (à proposer en début de session)
 - Abonnement Fish Audio **Plus** : 250 000 crédits, renouvelés le 2 janvier 2027. Voice Design disponible.
 - Prochaines étapes prévues, à lancer uniquement avec le signal de l'utilisateur :
-  1. Générer **12 poses** de Scrubby (nano-banana-2-1, image de référence `images/scrubby_reference.webp`, fond blanc, environ 450 crédits par pose) : choqué, bras croisés méfiant, pétrit énervé, roule un croissant, allongé dans un évier, croque un plat, verse dans une poêle, remue une poêle, pointe le spectateur, fatigué, montre ses muscles, rit aux éclats.
+  - FAIT (4 déc. 2026) : 15 poses 3D dans `images/poses/` ; vidéo 2 « fondant Kinder Bueno » dans `projet2/` (environ 25 000 crédits utilisés au total).
+  1. Avoir l'avis de l'utilisateur sur la vidéo 2 et la corriger.
   2. Créer 2 ou 3 voix d'essai originales pour Scrubby avec Voice Design.
-  3. Refaire la vidéo des croissants : toutes les poses, le script oral (`scripts/script_croissants_v3_oral.txt`), la nouvelle voix et le miroir.
+  3. Refaire la vidéo des croissants avec les nouvelles poses, le script oral (`scripts/script_croissants_v3_oral.txt`) et le miroir.
 
 ## Organisation du dépôt
 - `FICHE_RECAP.md` : tout ce qu'on a appris (à lire en premier).
-- `images/` : Scrubby (référence et poses détourées).
-- `outils/` : `detour.py` (détourage du fond blanc), `whoosh.py` (fabrication de whoosh), `montage_v2.py` (montage complet, modèle à adapter).
+- `images/` : Scrubby. `images/poses/` = les 15 poses 3D détourées (à utiliser), `images/poses_fond_bleu/` = les mêmes sur fond bleu.
+- `outils/` : `detour_bleu.py` (détourage fond bleu, à privilégier), `detour3d.py` (essai fond blanc, imparfait), `detour.py` (détourage du fond blanc pour dessins à contour noir), `whoosh.py` (fabrication de whoosh), `montage_v2.py` (montage complet, modèle à adapter).
 - `scripts/` : exemples de scripts de voix off.
 - `sfx/` : whoosh fabriqués par Claude et effets sonores découpés.
 - `sources/` : vidéos d'origine (Bart, croissants, pack d'effets), utilisées avec l'autorisation des créateurs.
+- `projet2/` : vidéo 2, fondant Kinder Bueno (source, voix, scripts de montage, vidéo finale).
 - `croissants/` : tout le projet croissants (voix, transcriptions, scripts, plan, vidéos v1 et v2).
 - `essais/` : premiers essais de voix (goéland, Titi, Bob…) et de images.
