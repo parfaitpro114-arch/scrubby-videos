@@ -19,21 +19,33 @@
   - Le modèle `drama-3` joue trop lentement (98 s au lieu de 73 s) : à éviter pour ces vidéos.
   - Si un mot est raté (ex. « voilààà » bafouillé), régénérer **seulement la phrase** et la recoller.
 - Modèle gratuit (API) : en-tête `model: s2.1-pro-free`. Les indications d'émotion entre crochets sont jouées, pas lues : `[excited]`, `[laughs]`, `[sighs]`, `[whispers]`, `[shocked]`, `[angry]`, `[suspicious]`, `[proud]`.
-- **Pour une voix naturelle, pas « IA »** :
-  - Écrire le script **comme on parle** : « nan mais attends », « bon », « hein », « bah », « allez ».
-  - Étirer certaines voyelles : « grossiiir », « voilààà ». Mettre des « … » pour les pauses.
-  - Une émotion différente presque à chaque phrase.
-  - **Ne pas accélérer la voix** et **ne pas couper les respirations** : c'est ce qui la rend robotique. Raccourcir plutôt le script (environ 170 mots pour 1 minute).
-- Exemple de script à l'oral : `scripts/script_croissants_v3_oral.txt` (écrit, jamais généré).
+- **Modèle à suivre : `sources/reference_voix_douce.mp4`** (vidéo de référence envoyée par l'utilisateur, transcription dans `sources/reference_voix_douce_stt.json`).
+  - Voix **douce, calme, pince-sans-rire**, qui déroule sans s'arrêter : environ **260 mots par minute**, pauses de 0,02 à 0,1 s entre les phrases. Elle ne joue pas la comédie : ce sont les mots qui sont drôles, pas le ton.
+  - **Le texte compte pour la génération** : chaque virgule, chaque point et chaque retour à la ligne change la voix. Il faut donc écrire des phrases propres et bien ponctuées :
+    - une phrase = une étape, terminée par un point ;
+    - des virgules seulement là où l'on respire ;
+    - pas de « … », pas de « hein », « bah » ni « nan mais », pas de voyelles étirées ;
+    - pas (ou très peu) de balises d'émotion entre crochets ;
+    - pas de lignes vides.
+  - Ne PAS accélérer la voix après coup : c'est le script, assez dense, qui donne le rythme.
+- (Ancienne méthode « oral avec … et [émotions] » : abandonnée, elle donnait une voix lente et forcée.)
 
-## Le style du script (consignes de l'utilisateur, 4 déc. 2026)
-- **La recette d'abord.** Les gens regardent pour la recette : la suivre étape par étape, clairement (« on verse la farine, attention à ne pas… »). Quantités, temps, températures exacts.
-- **Une seule grosse blague, au début** : une accroche débile qui compare avec un truc sans rapport. Exemples : « Je comprends pas les gens qui paient GTA 6 alors que tu peux faire ça… », « Je comprends pas qu'il y ait des gens payés 6 000 euros de l'heure pour faire ces pâtes, alors que c'est super facile ».
-- **Ensuite, seulement des mini-blagues de 2 ou 3 mots collées aux ingrédients** : « du sucre sucré », « du fromage râpé râpé », « des œufs de poule ou de dinosaure ». Pas d'explication.
-- **Pas de blagues longues** qui coupent la recette (à éviter : « tu tapes comme sur la tête de ton petit frère », « sieste au fond de l'évier »…).
-- Durée : **1 minute ou un peu plus**. Les silences ne sont pas un problème : on peut laisser respirer la recette.
-- Garder les appels à l'action : « enregistre la vidéo » au milieu, « partage, enregistre, abonne-toi » à la fin.
-- Écrire comme on parle (« bon », « hein », « allez ») pour une voix naturelle.
+## Le style du script (consignes de l'utilisateur + vidéo de référence)
+- **La recette d'abord**, étape par étape, dans l'ordre exact des images. Les gens regardent pour la recette.
+- **L'accroche** : une phrase absurde au début, puis on enchaîne direct sur la recette. Formules possibles :
+  - « Je comprends pas les gens qui paient [truc sans rapport : GTA 6…] alors que… » ;
+  - « payés 6 000 euros de l'heure pour faire ça, alors que c'est facile » ;
+  - une fausse histoire courte (« J'ai bossé 60 ans chez [chaîne] et ils m'ont viré, alors pour me venger je balance leur recette… »).
+- **Les blagues sont DANS la phrase de la recette**, dites sur le même ton calme, sans pause et sans explication :
+  - un faux détail absurde : « un œuf pondu par ton oncle éloigné », « le four de l'esthéticien du banquier de ton dentiste » ;
+  - un mot qui se répète : « sucre sucré », « sel salé » ;
+  - une fausse précision : « de manière impaire », « fait maison » sur un produit acheté, « Nutri-Score A » sur une pâte à tartiner ;
+  - une alternative idiote : « mains propres ou sales, ça dépend pour qui tu cuisines » ;
+  - une contradiction : « sans beurre » puis « tu mets 10 kilos de beurre ».
+- Une blague ne doit jamais rallonger l'étape de plus d'une petite phrase. Pas de blagues longues ni de mises en scène.
+- **Fin** : « Et voilà, nous y est. » (faute volontaire) puis « Je te laisse écouter ce bruit [croustillant…] quand je prends une bouchée », suivi d'un bruit absurde sans rapport (chasse d'eau, verre cassé…). Plus les appels à l'action.
+- Durée : 1 minute ou un peu plus. Les quantités, temps et températures restent exacts (sauf quand c'est clairement une blague).
+- Toujours écrire des blagues **originales** : ne pas recopier celles des vidéos de référence.
 
 ## Le montage (script : `outils/montage_v2.py`)
 - Format 1080 × 1920, 30 images/s, durée cible de 1 min à 1 min 08.
