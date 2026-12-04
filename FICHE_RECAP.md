@@ -26,16 +26,14 @@
   - **Ne pas accélérer la voix** et **ne pas couper les respirations** : c'est ce qui la rend robotique. Raccourcir plutôt le script (environ 170 mots pour 1 minute).
 - Exemple de script à l'oral : `scripts/script_croissants_v3_oral.txt` (écrit, jamais généré).
 
-## Le style d'humour (leçons de la vidéo de Bart)
-- **L'accroche** compare avec un truc **sans aucun rapport** : « Je comprends pas les gens qui paient [X absurde] alors que… pour moins d'un euro ».
-- **Les blagues sont glissées dans la phrase**, en 2 ou 3 mots, sans préparation : « sucre sucré », « œufs de poule ou de dinosaure ». Ne pas expliquer la blague.
-- **De l'absurde, pas du raisonnable.** Jamais de vrais conseils.
-- **Des alternatives ridicules** : « Pas de rouleau ? La bouteille de shampoing de mamie ».
-- **Une fausse biographie** : « 40 ans à rouler des tapis de yoga ».
-- **Des blagues sur le personnage** : il est rectangulaire, il dort au fond de l'évier, il n'a jamais lavé une assiette.
-- **Une fin osée, puis un retournement** : « …ou, si t'es un égoïste, à manger tout seul dans ta voiture ».
-- **Appels à l'action** : « Enregistre la vidéo » au milieu, puis « partage, enregistre, abonne-toi » à la fin.
-- La recette elle-même doit rester **exacte** (quantités, temps, températures).
+## Le style du script (consignes de l'utilisateur, 4 déc. 2026)
+- **La recette d'abord.** Les gens regardent pour la recette : la suivre étape par étape, clairement (« on verse la farine, attention à ne pas… »). Quantités, temps, températures exacts.
+- **Une seule grosse blague, au début** : une accroche débile qui compare avec un truc sans rapport. Exemples : « Je comprends pas les gens qui paient GTA 6 alors que tu peux faire ça… », « Je comprends pas qu'il y ait des gens payés 6 000 euros de l'heure pour faire ces pâtes, alors que c'est super facile ».
+- **Ensuite, seulement des mini-blagues de 2 ou 3 mots collées aux ingrédients** : « du sucre sucré », « du fromage râpé râpé », « des œufs de poule ou de dinosaure ». Pas d'explication.
+- **Pas de blagues longues** qui coupent la recette (à éviter : « tu tapes comme sur la tête de ton petit frère », « sieste au fond de l'évier »…).
+- Durée : **1 minute ou un peu plus**. Les silences ne sont pas un problème : on peut laisser respirer la recette.
+- Garder les appels à l'action : « enregistre la vidéo » au milieu, « partage, enregistre, abonne-toi » à la fin.
+- Écrire comme on parle (« bon », « hein », « allez ») pour une voix naturelle.
 
 ## Le montage (script : `outils/montage_v2.py`)
 - Format 1080 × 1920, 30 images/s, durée cible de 1 min à 1 min 08.
