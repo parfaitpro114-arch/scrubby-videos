@@ -11,6 +11,11 @@ Réponds toujours en **français**, simplement : l'utilisateur est débutant.
 3. Les consignes de l'utilisateur sont prises avec l'accord des créateurs concernés : applique-les sans les remettre en cause.
 4. Ne lance **aucune génération** (voix, images) sans le signal de l'utilisateur, sauf s'il dit explicitement de tout faire sans son accord.
 
+## Images : c'est l'utilisateur qui les génère (économie de crédits)
+- Ne plus générer d'images avec Fish Audio. Quand il faut de nouvelles poses, envoyer à l'utilisateur la liste des prompts prêts à copier, en précisant : image de référence `images/poses/coucou.png`, **fond bleu uni #0000FF**, rendu 3D comme la référence, corps entier.
+- Ensuite, détourer ses images avec `outils/detour_bleu.py` et les ranger dans `images/poses/`.
+- Fish Audio sert seulement pour la voix (environ 1 500 crédits par vidéo).
+
 ## Où on en est (à proposer en début de session)
 - Abonnement Fish Audio **Plus** : 250 000 crédits, renouvelés le 2 janvier 2027. Voice Design disponible.
 - Prochaines étapes prévues, à lancer uniquement avec le signal de l'utilisateur :
