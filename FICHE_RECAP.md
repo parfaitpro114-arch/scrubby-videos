@@ -71,6 +71,7 @@
 - Pas de personnages existants (Bart, Titi, Bob l'éponge…) : c'est un risque de suppression ou de démonétisation.
 
 ## Fichiers de référence
+- **Vidéo 3 (cookie Nutella, nouveau style recette + voix fluide)** : `projet3/` (`fond.py`, `montage.py`, `video_cookie_nutella.mp4`). Bruit absurde de fin fabriqué par `outils/pouet.py` (klaxon de clown, `sfx/decoupes/pouet.wav`). La voix Bob n°1 sans « … » ni balises parle à environ 215 mots/min : propre du premier coup.
 - **Vidéo 2 (fondant Kinder Bueno)** : `projet2/` (`fond.py` = plans + miroir, `montage.py` = Scrubby, sous-titres, effets ; vidéo `projet2/video_fondant_kinder.mp4`).
 - Vidéo test v2 : `croissants/video_croissants_v2.mp4`.
 - Effets sonores découpés : `sfx/decoupes/`.
