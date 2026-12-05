@@ -55,6 +55,8 @@
 - Format 1080 × 1920, 30 images/s, durée cible de 1 min à 1 min 08.
 - Les images de cuisine sont coupées sur chaque phrase (ralenties ou accélérées pour coller à la voix). **Couper** les textes incrustés et le visage du créateur d'origine.
 - **Miroir** (consigne de l'utilisateur, avec l'accord du créateur) : retourner horizontalement certains plans et en laisser d'autres à l'endroit, en alternance, sans casser la lecture. Ne jamais retourner un plan où un texte serait lu à l'envers, ni deux plans qui s'enchaînent sur le même geste (sinon le mouvement « saute »). Avec ffmpeg : ajouter `hflip` aux plans choisis. Si un emballage ou un texte est dans le décor (ex. boîtes en haut de l'image), zoomer à 1,55 calé en bas sur les plans retournés pour le sortir du cadre (voir `projet2/fond.py`).
+- **Nouvelle consigne (5 déc. 2026) : miroir sur TOUTE la vidéo** (tous les plans retournés). Ajouter un zoom 1,3 calé en bas pour sortir les emballages écrits du cadre ; sauter les plans avec un texte important (pancartes, œufs annotés). Voir `projet4/fond.py`.
+- Pour viser 1 min 00 à 1 min 06 sans accélérer la voix : ajouter de petites pauses (0,45 s) entre les étapes avec `projet4/voix_assemble.py`.
 - Scrubby en bas de l'écran, environ 1/3 de la hauteur, pieds légèrement sous le bord. Il **change de côté à chaque phrase** et entre en glissant (0,2 s) avec un petit rebond. Il « respire » légèrement.
 - Petits dessins sur les blagues : !!, ?, #!, Zzz, fumée, cœurs.
 - Sous-titres mot par mot, au centre, en majuscules blanches avec un contour noir. Les mots-chocs en jaune.
@@ -75,6 +77,7 @@
 - Pas de personnages existants (Bart, Titi, Bob l'éponge…) : c'est un risque de suppression ou de démonétisation.
 
 ## Fichiers de référence
+- **Vidéo 4 (croque-monsieur panés, miroir complet, 1 min 02)** : `projet4/`. Bruit de fin : `outils/boing.py` (`sfx/decoupes/boing.wav`).
 - **Vidéo 3 (cookie Nutella, nouveau style recette + voix fluide)** : `projet3/` (`fond.py`, `montage.py`, `video_cookie_nutella.mp4`). Bruit absurde de fin fabriqué par `outils/pouet.py` (klaxon de clown, `sfx/decoupes/pouet.wav`). La voix Bob n°1 sans « … » ni balises parle à environ 215 mots/min : propre du premier coup.
 - **Vidéo 2 (fondant Kinder Bueno)** : `projet2/` (`fond.py` = plans + miroir, `montage.py` = Scrubby, sous-titres, effets ; vidéo `projet2/video_fondant_kinder.mp4`).
 - Vidéo test v2 : `croissants/video_croissants_v2.mp4`.
